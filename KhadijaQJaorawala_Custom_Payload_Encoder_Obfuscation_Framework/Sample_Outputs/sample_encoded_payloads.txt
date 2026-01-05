@@ -1,0 +1,77 @@
+Custom Payload Encoder & Obfuscation Framework
+Sample Encoded and Obfuscated Payloads
+======================================
+
+NOTE:
+All payloads shown below are simple text strings.
+They are NOT real malware and are used only for educational purposes.
+
+
+--------------------------------------------------
+1. ORIGINAL PAYLOAD
+--------------------------------------------------
+Payload:
+malicious_payload_example
+
+Detection Status:
+Detected (signature matched)
+
+
+--------------------------------------------------
+2. BASE64 ENCODED PAYLOAD
+--------------------------------------------------
+Encoded Payload:
+bWFsaWNpb3VzX3BheWxvYWRfZXhhbXBsZQ==
+
+Detection Status:
+Not Detected (signature bypassed)
+
+
+--------------------------------------------------
+3. XOR ENCODED PAYLOAD (Key = 5)
+--------------------------------------------------
+Encoded Payload:
+h`ilfl`zpzud`f|`tdf`|d}d
+
+Detection Status:
+Not Detected
+
+
+--------------------------------------------------
+4. ROT13 ENCODED PAYLOAD
+--------------------------------------------------
+Encoded Payload:
+znypvbhf_cnlybnq_rknzcyr
+
+Detection Status:
+Partially Detected / Bypassed
+
+
+--------------------------------------------------
+5. BASE64 + RANDOM INSERTION OBFUSCATION
+--------------------------------------------------
+Obfuscated Payload:
+bWxFaWNpX3ZBczFheWxvYXRfZXhhbXBsZQ==
+
+Detection Status:
+Not Detected
+
+
+--------------------------------------------------
+6. ESCAPE SEQUENCE OBFUSCATION
+--------------------------------------------------
+Obfuscated Payload:
+\x6d\x61\x6c\x69\x63\x69\x6f\x75\x73\x5f\x70\x61\x79\x6c\x6f\x61\x64
+
+Detection Status:
+Not Detected
+
+
+--------------------------------------------------
+SUMMARY
+--------------------------------------------------
+Original payloads are easily detected by static signatures.
+Encoded and obfuscated payloads significantly reduce detection.
+Layered encoding and obfuscation provides better evasion.
+
+End of Sample Outputs
